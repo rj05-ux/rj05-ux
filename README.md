@@ -84,7 +84,6 @@ Smaller projects from internships and self-paced learning — less polished than
 
 - Rebuilding my fundamentals in public small, honest projects in [**the-rebuild**](https://github.com/rj05-ux/the-rebuild): Python, SQL, cloud, MLOps
 - Job-searching for Data Science / ML roles
-
 ---
 
 <p align="center">
