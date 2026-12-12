@@ -45,7 +45,7 @@ Most published ECG classifiers report great numbers because they're evaluated th
 - On the unseen INCART set, Macro-F1 drops to 0.3578. I reported that honestly instead of hiding it, because that gap *is* the finding it's what real-world generalization actually looks like
 - **Published in JETIR**, Vol. 13, Issue 7 (July 2026)
 
-🔗 [View Project](https://github.com/rj05-ux/CNN-BiLSTM-Dual-Attention-ECG-Classification) &nbsp;|&nbsp; 📄 📄 [Read the Paper (PDF)]https://github.com/rj05-ux/rj05-ux/blob/main/JETIR2607122_ECG_CNN-BiLSTM_Dual-Attention.pdf
+🔗 [View Project](https://github.com/rj05-ux/CNN-BiLSTM-Dual-Attention-ECG-Classification) &nbsp;|&nbsp; 
 
 <table>
 <tr>
